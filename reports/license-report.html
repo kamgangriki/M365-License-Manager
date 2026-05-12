@@ -1,0 +1,221 @@
+﻿<!DOCTYPE html>
+<html lang="fr">
+<head>
+    <meta charset="UTF-8">
+    <title>M365 License Optimizer</title>
+    <style>
+        * { box-sizing: border-box; margin: 0; padding: 0; }
+        body { font-family: Segoe UI, sans-serif; background: #f0f2f5; }
+        .header { background: linear-gradient(135deg, #1a237e, #0d47a1); color: white; padding: 25px 40px; }
+        .header h1 { font-size: 26px; margin-bottom: 8px; }
+        .header p { opacity: 0.8; font-size: 13px; }
+        .container { max-width: 1300px; margin: 30px auto; padding: 0 20px; }
+        .stats { display: flex; gap: 15px; margin-bottom: 25px; flex-wrap: wrap; }
+        .stat { background: white; border-radius: 10px; padding: 20px 25px; box-shadow: 0 2px 10px rgba(0,0,0,0.08); flex: 1; min-width: 140px; border-top: 4px solid #0d47a1; }
+        .stat h2 { font-size: 28px; color: #0d47a1; margin-bottom: 5px; }
+        .stat p { font-size: 13px; color: #666; }
+        .stat.green { border-top-color: #388e3c; } .stat.green h2 { color: #388e3c; }
+        .stat.red { border-top-color: #d32f2f; } .stat.red h2 { color: #d32f2f; }
+        .stat.orange { border-top-color: #f57c00; } .stat.orange h2 { color: #f57c00; }
+        .stat.purple { border-top-color: #7b1fa2; } .stat.purple h2 { color: #7b1fa2; }
+        .saving-banner { background: linear-gradient(135deg, #388e3c, #2e7d32); color: white; border-radius: 10px; padding: 20px 30px; margin-bottom: 25px; display: flex; justify-content: space-between; align-items: center; }
+        .saving-banner h2 { font-size: 22px; }
+        .saving-banner p { opacity: 0.9; font-size: 14px; margin-top: 5px; }
+        .saving-amount { font-size: 42px; font-weight: bold; }
+        .section { background: white; border-radius: 10px; padding: 25px; box-shadow: 0 2px 10px rgba(0,0,0,0.08); margin-bottom: 25px; overflow-x: auto; }
+        .section h2 { font-size: 16px; color: #0d47a1; margin-bottom: 15px; padding-bottom: 10px; border-bottom: 2px solid #e3f2fd; text-transform: uppercase; }
+        table { width: 100%; border-collapse: collapse; min-width: 900px; }
+        th { background: #0d47a1; color: white; padding: 10px 14px; text-align: left; font-size: 12px; }
+        td { padding: 10px 14px; border-bottom: 1px solid #f0f0f0; font-size: 12px; }
+        tr:hover { filter: brightness(0.97); }
+        .badge { padding: 3px 8px; border-radius: 20px; font-size: 11px; font-weight: bold; color: white; display: inline-block; }
+        .badge.green { background: #388e3c; }
+        .badge.red { background: #d32f2f; }
+        .badge.orange { background: #f57c00; }
+        .badge.blue { background: #1565c0; }
+        .badge.gray { background: #757575; }
+        code { background: #f5f5f5; padding: 2px 6px; border-radius: 4px; font-size: 11px; color: #1565c0; }
+        .footer { text-align: center; color: #999; font-size: 12px; padding: 20px; }
+    </style>
+</head>
+<body>
+    <div class="header">
+        <h1>💰 M365 License Optimizer</h1>
+        <p>Généré le 12/05/2026 à 23:50 | Seuil inactivité : 90 jours | Administrateur : Riki Kamgang</p>
+    </div>
+    <div class="container">
+        <div class="saving-banner">
+            <div>
+                <h2>💡 Économies potentielles identifiées</h2>
+                <p>En appliquant toutes les recommandations ci-dessous</p>
+            </div>
+            <div style="text-align:right">
+                <div class="saving-amount">104€<span style="font-size:18px">/mois</span></div>
+                <div style="font-size:14px; opacity:0.9">soit 1248€/an</div>
+            </div>
+        </div>
+
+        <div class="stats">
+            <div class="stat"><h2>12</h2><p>Utilisateurs analysés</p></div>
+            <div class="stat red"><h2>261€</h2><p>Coût mensuel actuel</p></div>
+            <div class="stat green"><h2>157€</h2><p>Coût après optimisation</p></div>
+            <div class="stat red"><h2>3</h2><p>Actions critiques</p></div>
+            <div class="stat orange"><h2>3</h2><p>Priorité haute</p></div>
+            <div class="stat green"><h2>6</h2><p>Licences optimales</p></div>
+        </div>
+
+        <div class="section">
+            <h2>📊 Analyse détaillée des licences</h2>
+            <table>
+                <tr>
+                    <th>Utilisateur</th>
+                    <th>Email</th>
+                    <th>Département</th>
+                    <th>Licence</th>
+                    <th>Statut</th>
+                    <th>Inactivité</th>
+                    <th>Coût/mois</th>
+                    <th>Économie</th>
+                    <th>Priorité</th>
+                    <th>Recommandation</th>
+                </tr>
+                <tr >
+        <td><strong>Riki Kamgang</strong></td>
+        <td>riki.kamgang@entreprise.fr</td>
+        <td>IT</td>
+        <td><code>Microsoft365-E3</code></td>
+        <td><span class='badge green'>✅ Actif</span></td>
+        <td>2 jours</td>
+        <td><strong>22€</strong></td>
+        <td><span class='badge green'>0€</span></td>
+        <td><span class='badge green'>✅ Optimal</span></td>
+        <td>Licence optimale — aucune action requise</td>
+    </tr><tr style='background:#fff3e0'>
+        <td><strong>Alice Martin</strong></td>
+        <td>alice.martin@entreprise.fr</td>
+        <td>RH</td>
+        <td><code>Microsoft365-E3</code></td>
+        <td><span class='badge green'>✅ Actif</span></td>
+        <td>117 jours</td>
+        <td><strong>22€</strong></td>
+        <td><span class='badge orange'>-22€/mois</span></td>
+        <td><span class='badge orange'>🟠 Haute</span></td>
+        <td>Vérifier l'utilisation — inactif depuis 117 jours</td>
+    </tr><tr style='background:#fff3e0'>
+        <td><strong>Bob Dupont</strong></td>
+        <td>bob.dupont@entreprise.fr</td>
+        <td>Finance</td>
+        <td><code>Microsoft365-E1</code></td>
+        <td><span class='badge green'>✅ Actif</span></td>
+        <td>173 jours</td>
+        <td><strong>8€</strong></td>
+        <td><span class='badge orange'>-8€/mois</span></td>
+        <td><span class='badge orange'>🟠 Haute</span></td>
+        <td>Vérifier l'utilisation — inactif depuis 173 jours</td>
+    </tr><tr >
+        <td><strong>Clara Bernard</strong></td>
+        <td>clara.bernard@entreprise.fr</td>
+        <td>IT</td>
+        <td><code>Microsoft365-E3</code></td>
+        <td><span class='badge green'>✅ Actif</span></td>
+        <td>3 jours</td>
+        <td><strong>22€</strong></td>
+        <td><span class='badge green'>0€</span></td>
+        <td><span class='badge green'>✅ Optimal</span></td>
+        <td>Licence optimale — aucune action requise</td>
+    </tr><tr style='background:#ffebee'>
+        <td><strong>David Petit</strong></td>
+        <td>david.petit@entreprise.fr</td>
+        <td>Marketing</td>
+        <td><code>Microsoft365-E3</code></td>
+        <td><span class='badge red'>❌ Inactif</span></td>
+        <td>223 jours</td>
+        <td><strong>22€</strong></td>
+        <td><span class='badge orange'>-22€/mois</span></td>
+        <td><span class='badge red'>🔴 Critique</span></td>
+        <td>Supprimer la licence — compte inactif</td>
+    </tr><tr >
+        <td><strong>Emma Leroy</strong></td>
+        <td>emma.leroy@entreprise.fr</td>
+        <td>RH</td>
+        <td><code>Microsoft365-E1</code></td>
+        <td><span class='badge green'>✅ Actif</span></td>
+        <td>12 jours</td>
+        <td><strong>8€</strong></td>
+        <td><span class='badge green'>0€</span></td>
+        <td><span class='badge green'>✅ Optimal</span></td>
+        <td>Licence optimale — aucune action requise</td>
+    </tr><tr style='background:#ffebee'>
+        <td><strong>Frank Dubois</strong></td>
+        <td>frank.dubois@entreprise.fr</td>
+        <td>Finance</td>
+        <td><code>Microsoft365-E3</code></td>
+        <td><span class='badge red'>❌ Inactif</span></td>
+        <td>270 jours</td>
+        <td><strong>22€</strong></td>
+        <td><span class='badge orange'>-22€/mois</span></td>
+        <td><span class='badge red'>🔴 Critique</span></td>
+        <td>Supprimer la licence — compte inactif</td>
+    </tr><tr >
+        <td><strong>Grace Morel</strong></td>
+        <td>grace.morel@entreprise.fr</td>
+        <td>IT</td>
+        <td><code>Microsoft365-E5</code></td>
+        <td><span class='badge green'>✅ Actif</span></td>
+        <td>1 jours</td>
+        <td><strong>35€</strong></td>
+        <td><span class='badge green'>0€</span></td>
+        <td><span class='badge green'>✅ Optimal</span></td>
+        <td>Licence optimale — aucune action requise</td>
+    </tr><tr >
+        <td><strong>Henri Simon</strong></td>
+        <td>henri.simon@entreprise.fr</td>
+        <td>Direction</td>
+        <td><code>Microsoft365-E5</code></td>
+        <td><span class='badge green'>✅ Actif</span></td>
+        <td>4 jours</td>
+        <td><strong>35€</strong></td>
+        <td><span class='badge green'>0€</span></td>
+        <td><span class='badge green'>✅ Optimal</span></td>
+        <td>Licence optimale — aucune action requise</td>
+    </tr><tr style='background:#fff3e0'>
+        <td><strong>Iris Laurent</strong></td>
+        <td>iris.laurent@entreprise.fr</td>
+        <td>Marketing</td>
+        <td><code>Microsoft365-E3</code></td>
+        <td><span class='badge green'>✅ Actif</span></td>
+        <td>162 jours</td>
+        <td><strong>22€</strong></td>
+        <td><span class='badge orange'>-22€/mois</span></td>
+        <td><span class='badge orange'>🟠 Haute</span></td>
+        <td>Vérifier l'utilisation — inactif depuis 162 jours</td>
+    </tr><tr style='background:#ffebee'>
+        <td><strong>Jules Martin</strong></td>
+        <td>jules.martin@entreprise.fr</td>
+        <td>RH</td>
+        <td><code>Microsoft365-E1</code></td>
+        <td><span class='badge red'>❌ Inactif</span></td>
+        <td>244 jours</td>
+        <td><strong>8€</strong></td>
+        <td><span class='badge orange'>-8€/mois</span></td>
+        <td><span class='badge red'>🔴 Critique</span></td>
+        <td>Supprimer la licence — compte inactif</td>
+    </tr><tr >
+        <td><strong>Kate Dupont</strong></td>
+        <td>kate.dupont@entreprise.fr</td>
+        <td>IT</td>
+        <td><code>Microsoft365-E5</code></td>
+        <td><span class='badge green'>✅ Actif</span></td>
+        <td>2 jours</td>
+        <td><strong>35€</strong></td>
+        <td><span class='badge green'>0€</span></td>
+        <td><span class='badge green'>✅ Optimal</span></td>
+        <td>Licence optimale — aucune action requise</td>
+    </tr>
+            </table>
+        </div>
+
+        <p class="footer">M365-License-Manager — Riki Kamgang | github.com/kamgangriki | linkedin.com/in/rikikamgang</p>
+    </div>
+</body>
+</html>

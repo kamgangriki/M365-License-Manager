@@ -1,0 +1,9 @@
+[2026-05-12 23:50:31] [INFO] 12 utilisateur(s) analysé(s)
+[2026-05-12 23:50:31] [WARNING] ?? Utilisateur inactif : Alice Martin (117 jours)
+[2026-05-12 23:50:31] [WARNING] ?? Utilisateur inactif : Bob Dupont (173 jours)
+[2026-05-12 23:50:31] [WARNING] ?? Compte inactif détecté : David Petit (22€/mois)
+[2026-05-12 23:50:31] [WARNING] ?? Compte inactif détecté : Frank Dubois (22€/mois)
+[2026-05-12 23:50:31] [WARNING] ?? Utilisateur inactif : Iris Laurent (162 jours)
+[2026-05-12 23:50:31] [WARNING] ?? Compte inactif détecté : Jules Martin (8€/mois)
+[2026-05-12 23:50:31] [SUCCESS] Analyse terminée — Économies potentielles : 104€/mois
+[2026-05-12 23:50:31] [SUCCESS] Rapport HTML généré : ..\reports\license-report.html

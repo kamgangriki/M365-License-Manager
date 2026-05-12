@@ -1,0 +1,13 @@
+﻿Utilisateur,Email,Departement,Licence,DerniereConnexion,StatutCompte,CoutMensuel
+Riki Kamgang,riki.kamgang@entreprise.fr,IT,Microsoft365-E3,2026-05-10,Actif,22
+Alice Martin,alice.martin@entreprise.fr,RH,Microsoft365-E3,2026-01-15,Actif,22
+Bob Dupont,bob.dupont@entreprise.fr,Finance,Microsoft365-E1,2025-11-20,Actif,8
+Clara Bernard,clara.bernard@entreprise.fr,IT,Microsoft365-E3,2026-05-09,Actif,22
+David Petit,david.petit@entreprise.fr,Marketing,Microsoft365-E3,2025-10-01,Inactif,22
+Emma Leroy,emma.leroy@entreprise.fr,RH,Microsoft365-E1,2026-04-30,Actif,8
+Frank Dubois,frank.dubois@entreprise.fr,Finance,Microsoft365-E3,2025-08-15,Inactif,22
+Grace Morel,grace.morel@entreprise.fr,IT,Microsoft365-E5,2026-05-11,Actif,35
+Henri Simon,henri.simon@entreprise.fr,Direction,Microsoft365-E5,2026-05-08,Actif,35
+Iris Laurent,iris.laurent@entreprise.fr,Marketing,Microsoft365-E3,2025-12-01,Actif,22
+Jules Martin,jules.martin@entreprise.fr,RH,Microsoft365-E1,2025-09-10,Inactif,8
+Kate Dupont,kate.dupont@entreprise.fr,IT,Microsoft365-E5,2026-05-10,Actif,35
